@@ -1,0 +1,331 @@
+<!-- ============================================================
+     BOHEMI : Branded Film as the "Digital Front Door" (concept mockup for the Round Two proposal)
+     Prepared by Red Pin Geek. NOT a live page; a visual to show Heather the Phase 3 film vision.
+     Concept: when the studio goes by-appointment, the branded film does the jobs the open
+     storefront door used to do (greeting, atmosphere, meeting the maker, guided education),
+     then gets cut into clips placed across the site.
+     Bohemi brand only: palette sage #bebdaa / cream #f8f0e7 / near-black-green #131815 /
+     forest #536649 / oxblood #611b1b. Display = Prata; body = Mulish (web stand-in for
+     Filson Pro / Gotham, which are licensed). Dark look, warm voice. 0 em dashes.
+     The film embedded here is Andrea's placeholder Vimeo (vimeo.com/1063019755); final film TBD.
+     If the player shows a privacy notice, set the Vimeo video's embed privacy to allow this
+     domain (or "anywhere"), or supply the unlisted hash. Imagery is Bohemi's own product photos.
+     ============================================================ -->
+<div class="bohemi-film">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Prata&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+    .bohemi-film{--sage:#bebdaa;--cream:#f8f0e7;--ink:#131815;--forest:#536649;--oxblood:#611b1b;
+      --sage-soft:#d6d5c6;--line:#cdc9ba;
+      font-family:'Mulish',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);
+      background:var(--cream);max-width:100%;margin:0 auto;box-sizing:border-box;line-height:1.6;}
+    .bohemi-film *{box-sizing:border-box;}
+    .bohemi-film p{margin:0;}
+    .bohemi-film .wrap{max-width:1100px;margin:0 auto;padding:0 22px;}
+    .bohemi-film .serif{font-family:'Prata',Georgia,serif;font-weight:400;letter-spacing:.01em;}
+
+    /* site chrome */
+    .bf-bar{background:var(--ink);color:var(--cream);padding:14px 22px;display:flex;align-items:center;justify-content:space-between;}
+    .bf-bar .brand{font-family:'Prata',serif;font-size:20px;letter-spacing:.34em;}
+    .bf-bar .brand small{display:block;font-family:'Mulish',sans-serif;font-size:8.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--sage);margin-top:3px;}
+    .bf-bar .nav{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);}
+    .bf-flag{background:var(--oxblood);color:var(--cream);text-align:center;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:8px 22px;}
+
+    /* HERO film */
+    .bf-hero{background:var(--ink);color:var(--cream);padding:64px 22px 72px;}
+    .bf-hero .eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--sage);margin:0 0 18px;text-align:center;}
+    .bf-hero h1{font-family:'Prata',serif;font-weight:400;font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 auto 18px;color:var(--cream);text-align:center;max-width:760px;}
+    .bf-hero .lede{max-width:640px;margin:0 auto 34px;font-size:clamp(1rem,2.2vw,1.16rem);font-weight:300;color:#e0d7c9;line-height:1.7;text-align:center;}
+    .bf-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:5px;overflow:hidden;background:#000;border:1px solid rgba(248,240,231,.16);box-shadow:0 30px 60px rgba(0,0,0,.4);}
+    .bf-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+    .bf-cap{text-align:center;font-size:12px;font-style:italic;letter-spacing:.04em;color:var(--sage);margin:16px 0 30px;}
+    .bf-cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;}
+    .btn{display:inline-block;padding:15px 30px;border-radius:2px;font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:.25s;}
+    .btn-primary{background:var(--oxblood);color:var(--cream);border:1px solid var(--oxblood);}
+    .btn-primary:hover{background:#7a2323;}
+    .btn-ghost{background:transparent;color:var(--cream);border:1px solid rgba(248,240,231,.4);}
+    .btn-ghost:hover{border-color:var(--cream);}
+
+    /* section shell */
+    .sec{padding:72px 0;}
+    .sec.cream{background:var(--cream);}
+    .sec.sage{background:var(--sage);}
+    .sec.dark{background:var(--ink);color:var(--cream);}
+    .sec-head{text-align:center;max-width:680px;margin:0 auto 42px;}
+    .sec-head .kicker{font-size:11.5px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--oxblood);margin:0 0 14px;}
+    .sec.sage .sec-head .kicker{color:var(--ink);}
+    .sec.dark .sec-head .kicker{color:var(--sage);}
+    .sec-head h2{font-family:'Prata',serif;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.14;margin:0 0 16px;}
+    .sec-head p{font-size:1.02rem;color:#3c4138;line-height:1.7;}
+    .sec.sage .sec-head p{color:#2c302a;}
+    .sec.dark .sec-head p{color:#d8cfc2;}
+
+    /* job cards */
+    .jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;}
+    .job{background:var(--cream);border:1px solid var(--line);border-radius:3px;padding:26px 24px;}
+    .sec.sage .job{background:var(--cream);border-color:#c3c1ad;}
+    .job .n{font-family:'Prata',serif;font-size:13px;color:var(--oxblood);letter-spacing:.1em;margin:0 0 12px;}
+    .job h3{font-family:'Prata',serif;font-size:1.32rem;margin:0 0 10px;line-height:1.2;}
+    .job p{font-size:.95rem;color:#43473e;line-height:1.65;}
+
+    /* placement cards */
+    .places{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+    .place{position:relative;border-radius:4px;overflow:hidden;display:block;text-decoration:none;color:var(--cream);border:1px solid var(--line);}
+    .place .poster{position:relative;aspect-ratio:16/10;overflow:hidden;}
+    .place .poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+    .place .poster::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,24,21,.22),rgba(19,24,21,.78));}
+    .place .tag{position:absolute;top:14px;left:14px;z-index:2;font-size:9.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:var(--sage);padding:5px 10px;border-radius:2px;}
+    .place .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;width:56px;height:56px;border-radius:50%;background:rgba(248,240,231,.94);display:flex;align-items:center;justify-content:center;transition:.25s;}
+    .place:hover .play{transform:translate(-50%,-50%) scale(1.08);}
+    .place .play::after{content:'';margin-left:5px;border-left:17px solid var(--ink);border-top:11px solid transparent;border-bottom:11px solid transparent;}
+    .place .body{background:var(--ink);padding:20px 22px 22px;}
+    .place .body h3{font-family:'Prata',serif;font-size:1.22rem;margin:0 0 7px;color:var(--cream);}
+    .place .body p{font-size:.9rem;color:#cfc6b9;line-height:1.6;}
+
+    /* found band */
+    .found{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;}
+    .found .copy h2{font-family:'Prata',serif;font-size:clamp(1.6rem,3.6vw,2.3rem);line-height:1.16;margin:0 0 16px;}
+    .found .copy .kicker{font-size:11.5px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--sage);margin:0 0 14px;}
+    .found .copy p{color:#d8cfc2;font-size:1.02rem;line-height:1.72;}
+    .found .chips{display:flex;flex-direction:column;gap:12px;}
+    .chip{background:rgba(248,240,231,.05);border:1px solid rgba(248,240,231,.16);border-radius:3px;padding:16px 18px;}
+    .chip .t{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin:0 0 5px;}
+    .chip p{font-size:.92rem;color:#cfc6b9;line-height:1.55;}
+
+    /* footer note */
+    .bf-foot{background:var(--ink);color:#a7a597;font-size:11.5px;line-height:1.7;padding:30px 22px;text-align:center;border-top:1px solid rgba(248,240,231,.1);}
+    .bf-foot strong{color:var(--sage);font-weight:600;}
+
+    @media (max-width:860px){
+      .places{grid-template-columns:1fr;}
+      .found{grid-template-columns:1fr;gap:26px;}
+    }
+
+    /* ===== Bohemi realistic site chrome (header + footer), .bsite- scoped ===== */
+    .bsite-head{background:#19261e;padding:20px 28px 0;font-family:'Mulish',-apple-system,sans-serif;}
+    .bsite-head .top{display:flex;align-items:center;justify-content:space-between;max-width:1280px;margin:0 auto;gap:24px;}
+    .bsite-head .ic{display:flex;gap:20px;align-items:center;flex:1;}
+    .bsite-head .ic.r{justify-content:flex-end;}
+    .bsite-head .ic svg{width:19px;height:19px;stroke:#cdb083;fill:none;stroke-width:1.4;}
+    .bsite-logo{font-family:'Prata',serif;font-size:30px;letter-spacing:.32em;color:#cdb083;text-decoration:none;line-height:1;text-align:center;padding-left:.32em;white-space:nowrap;}
+    .bsite-logo small{display:block;font-family:'Mulish',sans-serif;font-size:8.5px;font-weight:500;letter-spacing:.46em;margin-top:9px;color:#cdb083;padding-left:.46em;}
+    .bsite-nav{display:flex;gap:28px;justify-content:center;align-items:center;flex-wrap:wrap;max-width:1280px;margin:18px auto 0;padding:16px 0 18px;}
+    .bsite-nav a{font-family:'Mulish',sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#cdb083;text-decoration:none;padding-bottom:7px;border-bottom:2px solid transparent;}
+    .bsite-nav a.on{border-bottom-color:#cdb083;}
+    .bsite-flag{background:#611b1b;color:#f8f0e7;text-align:center;font-family:'Mulish',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:9px 22px;}
+    .bsite-foot{background:#19261e;padding:62px 28px 0;font-family:'Mulish',-apple-system,sans-serif;border-top:1px solid rgba(205,176,131,.16);}
+    .bsite-foot .grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1.15fr 1fr 1fr;gap:30px;}
+    .bsite-foot h4{font-family:'Mulish',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#cdb083;margin:0 0 18px;}
+    .bsite-foot .col a{display:block;font-family:'Prata',serif;font-size:14.5px;color:#cdb083;text-decoration:none;margin:0 0 13px;opacity:.9;}
+    .bsite-foot .col a:hover{opacity:1;}
+    .bsite-foot .mid{text-align:center;}
+    .bsite-foot .badge{width:120px;height:120px;border:1px solid rgba(205,176,131,.5);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;}
+    .bsite-foot .badge svg{width:42px;height:56px;stroke:#cdb083;fill:none;stroke-width:1.3;}
+    .bsite-foot .social{display:flex;gap:20px;justify-content:center;}
+    .bsite-foot .social svg{width:21px;height:21px;stroke:#cdb083;fill:none;stroke-width:1.3;}
+    .bsite-foot .legal{max-width:1280px;margin:46px auto 0;display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;padding-bottom:34px;}
+    .bsite-foot .legal .meta{font-family:'Prata',serif;font-size:12.5px;color:rgba(205,176,131,.72);line-height:1.75;}
+    .bsite-foot .legal .lk a{display:inline-block;font-family:'Prata',serif;font-size:13px;color:#cdb083;text-decoration:none;margin-left:24px;}
+    .bsite-foot .ox{height:10px;background:#611b1b;margin:0 -28px;}
+    @media(max-width:860px){
+      .bsite-logo{font-size:21px;}
+      .bsite-head .ic.l{display:none;}
+      .bsite-nav{gap:14px;}
+      .bsite-nav a{font-size:10px;letter-spacing:.08em;padding-bottom:5px;}
+      .bsite-foot .grid{grid-template-columns:1fr 1fr;gap:30px 22px;}
+      .bsite-foot .mid{grid-column:1 / -1;order:-1;margin-bottom:8px;}
+      .bsite-foot .legal{flex-direction:column;}
+    }
+  </style>
+
+  <!-- ===== Bohemi site header (realistic chrome) ===== -->
+  <header class="bsite-head">
+    <div class="top">
+      <div class="ic l">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M5 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5"></path></svg>
+        <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg>
+      </div>
+      <a class="bsite-logo" href="#">BOHEMI<small>FUTURE HEIRLOOMS</small></a>
+      <div class="ic r">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M5 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5"></path></svg>
+        <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7z"></path><path d="M9 8a3 3 0 0 1 6 0"></path></svg>
+      </div>
+    </div>
+    <nav class="bsite-nav">
+      <a href="#">Engagement Rings</a><a href="#">Jewelry</a><a href="#">Gifts</a><a href="#">Ring Education</a><a href="#">Permanent Jewelry</a><a class="on" href="#">Appointments</a><a href="#">Stone Catalog</a><a href="#">Custom</a>
+    </nav>
+  </header>
+  <div class="bsite-flag">Concept mockup &middot; prepared by Red Pin Geek &middot; placeholder film</div>
+
+  <!-- HERO: the film as the front door -->
+  <section class="bf-hero">
+    <div class="wrap">
+      <p class="eyebrow">Your film, as the front door</p>
+      <h1>When the door is by appointment, the film keeps it open</h1>
+      <p class="lede">Going by appointment does not mean going quiet. Your branded film does the work the open storefront used to do. It welcomes people, sets the mood, and introduces the maker, before they ever book a time.</p>
+      <div class="bf-video">
+        <iframe src="https://player.vimeo.com/video/1063019755?title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Bohemi branded film placeholder"></iframe>
+      </div>
+      <p class="bf-cap">Placeholder film for this concept. Your branded Bohemi film lives in this spot.</p>
+      <div class="bf-cta">
+        <a class="btn btn-primary" href="#">Book an appointment</a>
+        <a class="btn btn-ghost" href="#">Explore custom</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- the open door, online -->
+  <section class="sec cream">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">The open door, online</p>
+        <h2>One film does what a walk-in used to</h2>
+        <p>A storefront door quietly does a lot of jobs at once. Here is how the film picks them up when the booking moves online.</p>
+      </div>
+      <div class="jobs">
+        <div class="job">
+          <p class="n">01</p>
+          <h3>Greeting and reassurance</h3>
+          <p>The first ten seconds say you are in the right place. The film welcomes people the way a hello at the door once did.</p>
+        </div>
+        <div class="job">
+          <p class="n">02</p>
+          <h3>Atmosphere</h3>
+          <p>The light, the studio, the craft on the bench. The feeling people used to get walking in, now they get it on the screen.</p>
+        </div>
+        <div class="job">
+          <p class="n">03</p>
+          <h3>Meet the maker</h3>
+          <p>Seeing you and the work builds trust faster than any product grid. A real person, a real bench, a real process.</p>
+        </div>
+        <div class="job">
+          <p class="n">04</p>
+          <h3>Guided education</h3>
+          <p>The things you would explain in person about custom, stones, and timelines. The film starts that conversation for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- shot once, placed everywhere -->
+  <section class="sec sage">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Shot once, used everywhere</p>
+        <h2>The film becomes clips across your site</h2>
+        <p>We shoot the film once, then cut it into short clips that live wherever a buyer needs reassurance. The same film works in several places at the same time.</p>
+      </div>
+      <div class="places">
+        <a class="place" href="#">
+          <div class="poster">
+            <span class="tag">Film clip</span>
+            <img src="https://bohemi.com/cdn/shop/articles/Ashley_starbrite_sapphire_willow_ring11_700074e7-407f-4afa-ac28-f993ad7d900f_1512x.jpg?v=1778702852" alt="Bohemi handcrafted engagement ring, film welcome clip placeholder" loading="lazy">
+            <span class="play"></span>
+          </div>
+          <div class="body">
+            <h3>On the homepage</h3>
+            <p>A short welcome clip greets every first-time visitor the moment they land.</p>
+          </div>
+        </a>
+        <a class="place" href="#">
+          <div class="poster">
+            <span class="tag">Film clip</span>
+            <img src="https://bohemi.com/cdn/shop/files/Arcadia_Sapphire_Engagement_Ring_1080x.jpg?v=1762545200" alt="Bohemi Arcadia sapphire engagement ring, custom process clip placeholder" loading="lazy">
+            <span class="play"></span>
+          </div>
+          <div class="body">
+            <h3>On the custom jewelry page</h3>
+            <p>A process clip shows how a one of a kind ring comes together, start to finish.</p>
+          </div>
+        </a>
+        <a class="place" href="#">
+          <div class="poster">
+            <span class="tag">Film clip</span>
+            <img src="https://bohemi.com/cdn/shop/files/Olympia_emerald_cut_diamond_engagement_ring6_1080x.jpg?v=1776810900" alt="Bohemi Olympia emerald cut engagement ring, meet the maker clip placeholder" loading="lazy">
+            <span class="play"></span>
+          </div>
+          <div class="body">
+            <h3>On the appointments page</h3>
+            <p>A meet the maker clip makes booking a time feel personal, not formal.</p>
+          </div>
+        </a>
+        <a class="place" href="#">
+          <div class="poster">
+            <span class="tag">Film clip</span>
+            <img src="https://bohemi.com/cdn/shop/files/Nyx_Engagement_Ring_14k_Yellow_Gold_1080x.jpg?v=1762547395" alt="Bohemi Nyx engagement ring, after-hours welcome clip placeholder" loading="lazy">
+            <span class="play"></span>
+          </div>
+          <div class="body">
+            <h3>On the after-hours QR card</h3>
+            <p>A scan at the door plays the welcome film when the studio is closed.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- a quiet bonus: found -->
+  <section class="sec dark">
+    <div class="wrap">
+      <div class="found">
+        <div class="copy">
+          <p class="kicker">A quiet bonus</p>
+          <h2>The film also helps people find you</h2>
+          <p>Hosted and tagged the right way, the film becomes something search engines and AI assistants can read and surface. It is one more place Bohemi shows up when someone is looking for an alternative engagement ring, and it points them straight back to you.</p>
+        </div>
+        <div class="chips">
+          <div class="chip">
+            <p class="t">Tagged for discovery</p>
+            <p>Video markup tells Google and AI what the film is, so it can be shown in results and answers.</p>
+          </div>
+          <div class="chip">
+            <p class="t">Built to be recommended</p>
+            <p>A real maker on film is exactly the kind of trust signal that helps Bohemi get recommended, not just listed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Bohemi site footer (realistic chrome) ===== -->
+  <footer class="bsite-foot">
+    <div class="grid">
+      <div class="col">
+        <h4>About</h4>
+        <a href="#">Our Story</a><a href="#">Our Jewelry Store</a><a href="#">Shipping &amp; Ordering</a><a href="#">Returns &amp; Exchanges</a><a href="#">Wear &amp; Repair</a><a href="#">Trust</a>
+      </div>
+      <div class="col">
+        <h4>Services</h4>
+        <a href="#">Permanent Jewelry</a><a href="#">Custom &amp; Heirloom</a><a href="#">Precious Metal Credit</a><a href="#">Book Appointments</a><a href="#">Contact Us</a><a href="#">FAQs</a>
+      </div>
+      <div class="mid">
+        <div class="badge"><svg viewBox="0 0 42 56"><path d="M9 4h24M9 52h24M12 4c0 13 18 19 18 24s-18 11-18 24M30 4c0 13-18 19-18 24s18 11 18 24"></path></svg></div>
+        <div class="social">
+          <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.1"></circle></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-3.1 16.4c-.07-.7-.02-1.7.16-2.5l1-4.2s-.25-.5-.25-1.3c0-1.2.7-2.1 1.6-2.1.75 0 1.1.56 1.1 1.23 0 .75-.48 1.9-.73 2.95-.2.88.44 1.6 1.3 1.6 1.57 0 2.6-2 2.6-4.37 0-1.8-1.2-3.15-3.45-3.15a3.9 3.9 0 0 0-4.06 3.9c0 .78.23 1.32.6 1.74.16.2.18.28.12.5l-.17.68c-.06.22-.23.3-.5.18-1.05-.43-1.55-1.6-1.55-2.9C6.5 7.9 8.3 5.6 12 5.6c2.97 0 4.95 2.13 4.95 4.43 0 3.05-1.7 5.3-4.2 5.3-.84 0-1.63-.45-1.9-.96l-.5 1.95c-.18.7-.6 1.45-.86 1.95A8.5 8.5 0 1 0 12 3.5z"></path></svg>
+          <svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"></rect><path d="M3.5 6.5l8.5 6 8.5-6"></path></svg>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Shop</h4>
+        <a href="#">Bolo Bar</a><a href="#">Engagement Rings</a><a href="#">Designers</a><a href="#">Gift Cards</a><a href="#">Ring Sizers</a><a href="#">Stone Catalog</a>
+      </div>
+      <div class="col">
+        <h4>Education</h4>
+        <a href="#">Blog</a><a href="#">Metals</a><a href="#">Financing</a><a href="#">Inspiration</a><a href="#">FAQs</a><a href="#">Testimonials</a>
+      </div>
+    </div>
+    <div class="legal">
+      <div class="meta">&copy; 2026 Bohemi. Design &amp; development by TracySailors.com.<br>Bohemi Jewelry Store on the west end of Pearl St. in downtown Boulder, Colorado<br>1909 9th St., Unit 130 | Boulder, Colorado 80302 | (720) 636-2759</div>
+      <div class="lk"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+    </div>
+    <div class="ox"></div>
+  </footer>
+
+  <div class="bf-foot">
+    <strong>Concept mockup prepared by Red Pin Geek for the Bohemi Round Two proposal.</strong><br>
+    The film shown is a placeholder. Final brand fonts (Filson Pro, Gotham) are licensed; Prata and Mulish stand in here. Imagery is Bohemi's own product photography.
+  </div>
+
+</div>
